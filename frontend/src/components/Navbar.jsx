@@ -47,7 +47,7 @@ const Navbar = () => {
         <div className="container-fluid px-lg-5">
           {/* Brand Branding */}
           <Link className="navbar-brand d-flex align-items-center m-0 p-0" to="/" onClick={() => setIsNavOpen(false)}>
-            <img src={myLogo} alt="Logo" width="40" height="40" className="me-2 rounded-circle bg-white p-1 shadow-sm" />
+            <img src={myLogo} alt="Logo" width="40" height="40" className="me-2 rounded-circle bg-light p-1 shadow-sm" />
             <div className="d-flex flex-column lh-1">
               <span className="hindi-font fs-3 fw-bold text-white">दर्शन</span>
               <span className={`fs-6 fw-bold tracking-widest ${shouldBeOpaque ? 'text-dark' : 'text-white'}`} style={{ marginTop: '-2px', marginLeft: '6px' }}>EASE</span>

@@ -1,0 +1,27 @@
+{
+  "name": "darshanease",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+    },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harshg17/DarshanEase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Harshg17/DarshanEase/issues"
+  },
+  "homepage": "https://github.com/Harshg17/DarshanEase#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

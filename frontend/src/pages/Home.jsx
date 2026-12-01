@@ -47,14 +47,21 @@ const Home = () => {
   return (
     <div className="overflow-hidden">
       {/* 1. HERO SECTION (EDGE-TO-EDGE) */}
-      <div 
-        className="hero-wrapper d-flex align-items-center text-white" 
-        style={{ 
-          backgroundImage: 'linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url("https://dandapani.org/cdn-cgi/image/onerror=redirect,width=2880,height=1062,format=png/_astro/hero-desktop.B8H69DTE.jpg")', 
-          backgroundSize: 'cover', 
-          backgroundPosition: 'center', 
+      <div
+        className="hero-wrapper d-flex align-items-center text-white"
+        style={{
+          backgroundImage: `
+            linear-gradient(
+              rgba(0,0,0,0.5),
+              rgba(0,0,0,0.7)
+            ),
+            url('/images/hero.jpg')
+          `,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat',
           minHeight: '85vh',
-          marginTop: '-100px', // Pushes Hero behind the transparent Navbar
+          marginTop: '-100px',
           paddingTop: '100px'
         }}
       >
